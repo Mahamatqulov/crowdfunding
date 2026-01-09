@@ -1,0 +1,174 @@
+{
+  "Header": {
+    "creators": "For creators"
+  },
+  "Profile": {
+    "login": "Login"
+  },
+  "Hero": {
+    "title": "Dreams come true with ",
+    "subtitle": "SmartStart"
+  },
+  "ProjectManagement": {
+    "general_title": "How to start a project?",
+    "card_one_title": "Fill out the project form",
+    "card_one_text": "Describe your project in detail using our platform’s special template:",
+    "card_one_list": {
+      "first_item": "- Define your goals and deadlines",
+      "second_item": "- Add a detailed description and multimedia content",
+      "third_item": "- Create attractive rewards for investors"
+    },
+    "card_two_title": "Undergo professional review",
+    "card_two_text": "Your project will be reviewed by our expert team within 3 business days:",
+    "card_two_list": {
+      "first_item": "✔️ Checked for legal compliance",
+      "second_item": "✔️ Assessed for technical correctness",
+      "third_item": "✔️ Suggestions for improvements and optimization"
+    },
+    "card_three_title": "Present it to the public",
+    "card_three_text": "Once your project is activated:",
+    "card_three_list": {
+      "first_item": "📢 Use the platform’s built-in marketing tools",
+      "second_item": "🌐 Share through social networks",
+      "third_item": "📈 Track real-time statistics"
+    },
+    "cards_button": "Add Project"
+  },
+  "SignUp": {
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "loading": "Loading",
+    "create_account": "Create Account",
+    "error": "An error occurred during registration. Please try again.",
+    "error_fullname_length_one": "Full name must not exceed 30 characters",
+    "error_fullname_length_two": "Full name must be at least 5 characters long",
+    "error_fullname_existance": "Full name is required",
+    "error_fullname_type": "Full name must be a string",
+    "error_email_correction": "Please make sure the email is entered correctly",
+    "error_email_length_one": "Email must not exceed 30 characters",
+    "error_email_length_two": "Email must be at least 5 characters long",
+    "error_email_existance": "Email is required",
+    "error_email_type": "Email must be a string",
+    "error_password_strongness": "Password is not strong enough",
+    "error_password_length": "Password must be at least 5 characters long",
+    "error_password_existance": "Password is required",
+    "error_password_type": "Password must be a string",
+    "do_you_have_an_account": "Already have an account?",
+    "login": " Login",
+    "register": "Register",
+    "register_text_one": "By registering you agree to our",
+    "register_text_two": " Privacy Policy, Cookie Policy",
+    "register_text_three": "user agreement",
+    "register_text_four": ".",
+    "or_word": "or",
+    "and_word": " and",
+    "google_registrations": "Sign in with Google"
+  },
+  "Login": {
+    "login": "Login",
+    "new_in_website": "New to SmartStart?",
+    "register": " Register",
+    "error_email_existance": "All fields are required.",
+    "error_email_format": "Invalid email format.",
+    "error_password_length": "Password must be at least 8 characters long.",
+    "error_email_or_password": "Email or password is incorrect.",
+    "error_login": "Login error: ",
+    "error_unknown_login": "Unknown login error: ",
+    "error_server": "An error occurred on the server.",
+    "email": "Email",
+    "email_location": "Your email address",
+    "password": "Password",
+    "password_location": "Your password",
+    "remember_me": "Remember me",
+    "or_word": "or",
+    "google_registrations": "Sign in with Google"
+  },
+  "News": {
+    "news": "News",
+    "in_details": "In detail"
+  },
+  "ProjectStart": {
+    "introduction": "First, let's set up your project",
+    "choose_category": "Choose a category for your new project",
+    "extra_desc": "These will help funders find your project, and you can change them later if needed",
+    "category": "Category",
+    "select_category": "Select a category",
+    "project_lang": "Project language",
+    "next_page": "Next: Title and Description →",
+    "notice": "Please note: After launching the project, your ability to edit, hide, or delete it will be limited"
+  },
+  "AddSubcategory": {
+    "enter_title_desc": "Enter the project title and a brief description",
+    "guide": "This helps us provide better guidance for your project",
+    "title": "Title",
+    "description": "Description",
+    "back_page": "Back - Category",
+    "next_page": "Next: Funding Amount →",
+    "title_placeholder": "Enter your project name...",
+    "description_placeholder": "Detailed information about your project...",
+    "notice": "Note: Editing the entered information later may be limited"
+  },
+  "FundingGoal": {
+    "funding_goal": "Your Funding Goal and Deadlines",
+    "closing_date": "Closing Date",
+    "cash_amount": "Funding Amount (UZS)",
+    "back_page": "Back - Description",
+    "next_page": "Next: About the Project →",
+    "important_notes": "Important Notes:",
+    "min_amount": "Minimum funding amount - 1,000,000",
+    "max_deadline": "Maximum duration - 60 days",
+    "funding_goal_placeholder": "For example: 5 000 000",
+    "notice": "After selecting the date, the ability to change it will be limited."
+  },
+  "PublishingProject": {
+    "project_approval": "Project Approval in Progress",
+    "project_state": "Project Status:",
+    "is_pending": "Pending",
+    "next_actions": "Next Actions",
+    "admin_notes": "We are currently reviewing your project carefully. This process usually takes 1–3 business days. Once the review is complete, we will notify you via email.",
+    "notice": "If you would like to provide additional information to help speed up the review process, please contact us.",
+    "evaluation_status": "Review process"
+  },
+  "ProfileDropDown": {
+    "account": "Account",
+    "create_new_project": "Create Project",
+    "my_projects": "My Projects",
+    "profile": "Profile",
+    "saved_projects": "Saved Projects",
+    "logout": "Logout"
+  },
+  "TermsAndConditions": {
+    "main_heading": "User Agreement",
+    "first": {
+      "heading": "1. General Provisions",
+      "first": "1.1. This User Agreement (hereinafter referred to as the “Agreement”) governs the relationship between the Platform user (hereinafter referred to as the “User”) and the LLC company (hereinafter referred to as the “Company”), the owner of the smart-start.uz online platform.",
+      "second": "1.2. By registering on the Platform, the User confirms that they have read and agree to the terms of this Agreement."
+    },
+    "second": {
+      "heading": "2. Description of Platform Services",
+      "first": "2.1. The Platform provides Users with the opportunity to publish projects and/or make voluntary monetary contributions in support of projects."
+    },
+    "third": {
+      "heading": "3. Registration and User Account",
+      "first": "3.1. To use all the features of the Platform, the User must complete the registration process and provide accurate personal data.",
+      "second": "3.2. The User agrees to update the data in case of any changes."
+    },
+    "fourth": {
+      "heading": "4. Rights and Obligations of the Parties",
+      "first": "4.1. The User has the right to: publish projects (subject to moderation rules), make donations, and receive information about collected funds.",
+      "second": "4.2. The User undertakes not to publish false or illegal information, not to violate copyrights and other rights of third parties, and to comply with the legislation of the Republic of Uzbekistan.",
+      "third": "4.3. The Company has the right to: moderate and remove projects that violate the Platform’s policies and suspend account access in case of violations."
+    },
+    "fifth": {
+      "heading": "5. Financial Terms",
+      "first": "5.1. All contributions are voluntary.",
+      "second": "5.2. The platform commission is 10% of the collected funds (if applicable).",
+      "third": "5.3. Refunds are only possible in the event of a technical error or by decision of the administration, except in cases of fraud."
+    },
+    "sixth": {
+      "heading": "6. Liability",
+      "second": "6.1. The Company is not responsible for the actions of Users and the accuracy of the information posted in projects."
+    }
+  }
+}

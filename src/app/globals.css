@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var("--font-geist-sans");
+}
+
+@layer base {
+  @font-face {
+    font-family: "Blenda Script";
+    src: url("./fonts/Blenda-Script.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-blenda {
+    font-family: var("--font-blenda-script");
+    font-weight: 400;
+  }
+}
+
+@layer components {
+  nav.container a {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .last-item {
+    position: relative;
+    border-left: 1px solid #e0e0e0;
+    padding-left: 1rem;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hide-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+}
+input[type="text"]::-webkit-scrollbar {
+  display: none;
+  background: transparent;
+}
+
+.blue-background {
+  position: relative;
+  background: white;
+  transition: all 0.4s ease;
+}
+
+.blue-background::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: blue;
+  width: 0;
+  height: 100%;
+  transition: width 0.4s ease;
+}
+
+.blue-background:hover::before {
+  width: 100%;
+  content: "+";
+  color: white;
+  padding: 0 10px;
+}
+
+.blue-background:hover {
+  transform: translateY(-10%);
+}
+
+.blue-background:hover h3 {
+  color: white;
+  z-index: 10;
+}
+
+.blue-background:hover button {
+  background-color: transparent;
+  color: white;
+}
+
+select {
+  appearance: none; /* Remove native arrow */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background: white url("/arrow-down-icon.png") no-repeat right 10px center;
+  padding-right: 30px; /* Make room for your custom arrow */
+  background-size: 16px;
+}
+
+.countries-selection {
+  background-image: url("/arrow-full-down.png");
+}
+
+.main-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  column-gap: 20px;
+  row-gap: 50px;
+  justify-items: center;
+}
+
+.news-bullet {
+  @apply w-6 h-2 rounded-full bg-primary/20 transition-all cursor-pointer;
+}
+.news-bullet-active {
+  @apply bg-secondary w-6;
+}

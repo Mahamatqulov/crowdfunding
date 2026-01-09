@@ -1,0 +1,174 @@
+{
+  "Header": {
+    "creators": "Yaratuvchilar uchun"
+  },
+  "Profile": {
+    "login": "Tizimga kirish"
+  },
+  "Hero": {
+    "title": "SmartStart bilan orzular",
+    "subtitle": "ro'yobga chiqadi"
+  },
+  "ProjectManagement": {
+    "general_title": "Loyihani qanday boshlash kerak?",
+    "card_one_title": "Loyiha shaklini to'ldiring",
+    "card_one_text": "Platformamizning maxsus shaboni yordamida loyihangizni batafsil tasvirlang:",
+    "card_one_list": {
+      "first_item": "- Maqsad va muddatlaringizni belgilang",
+      "second_item": "- Batafsil tavsif va multimedia kontent qo'shing",
+      "third_item": "- Investorlar uchun jozibador mukofotlarni shakllantiring"
+    },
+    "card_two_title": "Professional tekshiruvdan o'ting",
+    "card_two_text": "Loyihangizni bizning ekspertlar jamoasi 3 ish kuni ichida:",
+    "card_two_list": {
+      "first_item": "✔️ Qonuniy talablargar mosligini tekshiradi",
+      "second_item": "✔️ Texnik jihatdan to'g'riligini baholaydi",
+      "third_item": "✔️ Takliflar va optimallashtirish uchun maslahat beradi"
+    },
+    "card_three_title": "Ommaga taqdim eting",
+    "card_three_text": "Loyihangiz faollashgach:",
+    "card_three_list": {
+      "first_item": "📢 Platformaning built-in marketing vositalaridan foydalaning",
+      "second_item": "🌐 Ijtimoiy tarmoqlar orqali tarqating",
+      "third_item": "📈 Real vaqtda statistikani kuzatib borin"
+    },
+    "cards_button": "Loyiha qo'shish"
+  },
+  "SignUp": {
+    "name": "Ism",
+    "email": "Elektron pochta",
+    "password": "parol",
+    "loading": "Yuklanmoqda",
+    "create_account": "Akkaunt yaratish",
+    "error": "Ro'yxatdan o'tishda xatolik yuz berdi. Iltimos, qayta urinib ko'ring.",
+    "error_fullname_length_one": "fullname 30 belgidan oshmasligi kerak",
+    "error_fullname_length_two": "fullname kamida 5 belgidan iborat bo'lishi kerak",
+    "error_fullname_existance": "fullname kiritilishi majburiy",
+    "error_fullname_type": "fullname string bo'lishi kerak",
+    "error_email_correction": "email to'g'ri kiritilganiga ishonch hosil qiling",
+    "error_email_length_one": "email 30 belgidan oshmasligi kerak",
+    "error_email_length_two": "email kamida 5 belgidan iborat bo'lishi kerak",
+    "error_email_existance": "email kiritilishi majburiy",
+    "error_email_type": "email string bo'lishi kerak",
+    "error_password_strongness": "password yetarlicha kuchli emas",
+    "error_password_length": "password kamida 5 belgidan iborat bo'lishi kerak",
+    "error_password_existance": "password kiritilishi majburiy",
+    "error_password_type": "password string bo'lishi kerak",
+    "do_you_have_an_account": "Akkauntingiz bormi?",
+    "login": " Tizimga kirish",
+    "register": "Ro`yhatdan o`tish",
+    "register_text_one": "Ro`yxatdan o`tish orqali siz bizning",
+    "register_text_two": " Maxfiylik siyosati, Cookie siyosati",
+    "register_text_three": "foydalanuvchi shartnomasi",
+    "register_text_four": "ga rozilik bildirasiz.",
+    "or_word": "yoki",
+    "and_word": " va",
+    "google_registrations": "Google orqali kirish"
+  },
+  "Login": {
+    "login": "Tizimga kirish",
+    "new_in_website": "SmartStart da yangimisiz?",
+    "register": " Ro`yhatdan o`tish",
+    "error_email_existance": "Barcha maydonlar majburiydir.",
+    "error_email_format": "Noto'g'ri elektron pochta formati.",
+    "error_password_length": "Parol kamida 8 ta belgidan iborat bo'lishi kerak.",
+    "error_email_or_password": "Email yoki parol noto‘g‘ri.",
+    "error_login": "Login error: ",
+    "error_unknown_login": "Unknown login error: ",
+    "error_server": "Serverda xatolik yuz berdi.",
+    "email": "Elektron pochta",
+    "email_location": "Elektron pochta manzilingiz",
+    "password": "Parol",
+    "password_location": "Parolingiz",
+    "remember_me": "Eslab qolish",
+    "or_word": "yoki",
+    "google_registrations": "Google bilan kirish"
+  },
+  "News": {
+    "news": "Yangiliklar",
+    "in_details": "Batafsil"
+  },
+  "ProjectStart": {
+    "introduction": "Avvalambor, keling, loyihangizni sozlab olaylik",
+    "choose_category": "Yangi loyihangiz uchun kategoriya tanlang",
+    "extra_desc": "Bular moliyalovchilarga loyihangizni topishda yordam beradi, va agar kerak bo`lsa, keyinroq ularni o`zgartirishingiz mumkin",
+    "category": "Kategoriya",
+    "select_category": "Kategoriyani tanlang",
+    "project_lang": "Loyiha tili",
+    "next_page": "Keyingi: Sarlavha va tavsif →",
+    "notice": "Iltimos, e`tibor bering: Loyiha ishga tushirilgandan so`ng, uni tahrirlash, yashirish yoki o`chirish imkoniyatingiz cheklangan"
+  },
+  "AddSubcategory": {
+    "enter_title_desc": "Loyiha sarlavhasi va qisqacha tavsifini kiriting",
+    "guide": "Bu bizga loyihangiz uchun yanada mos koʻrsatmalar berishda yordam beradi",
+    "title": "Sarlavha",
+    "description": "Tavsif",
+    "back_page": "Orqaga - Kategoriya",
+    "next_page": "Keyingi: Mablagʻ miqdori →",
+    "title_placeholder": "Loyihangiz nomini kiriting...",
+    "description_placeholder": "Loyihangiz haqida batafsil maʼlumot...",
+    "notice": "Diqqat: Kiritilgan maʼlumotlarni keyinroq oʻzgartirish cheklangan boʻlishi mumkin"
+  },
+  "FundingGoal": {
+    "funding_goal": "Moliyaviy maqsad va muddatlaringiz",
+    "closing_date": " Yakunlanish Sanasi",
+    "cash_amount": "Mablag' Miqdori (UZS)",
+    "back_page": "Orqaga - Tavsif",
+    "next_page": "Keyingi: Loyiha haqida →",
+    "important_notes": "Muhim eslatmalar:",
+    "min_amount": "Minimal mablag' miqdori - 1 000 000",
+    "max_deadline": "Maksimal muddat - 60 kun",
+    "funding_goal_placeholder": "Masalan: 5 000 000",
+    "notice": "Sanani tanlaganingizdan keyin o'zgartirish imkoni cheklangan"
+  },
+  "PublishingProject": {
+    "project_approval": "Loyiha Tasdiqlanmoqda",
+    "project_state": "Loyiha holati:",
+    "is_pending": "Kutilmoqda",
+    "next_actions": "Keyingi harakatlar",
+    "admin_notes": "Biz hozirda loyihangizni diqqat bilan tekshirmoqdamiz. Bu jarayon odatda 1-3 ish kunini oladi. Tekshiruv tugagach, sizga elektron pochta orqali xabar beramiz.",
+    "notice": "Tekshiruv jarayonini tezlashtirish uchun loyiha haqida qo'shimcha ma'lumot bermoqchi bo'lsangiz, iltimos biz bilan bog'laning.",
+    "evaluation_status": "Tekshiruv jarayoni"
+  },
+  "ProfileDropDown": {
+    "account": "Akkaunt",
+    "create_new_project": "Loyiha yaratish",
+    "my_projects": "Mening loyihalarim",
+    "profile": "Profil",
+    "saved_projects": "saqlangan loyihalar",
+    "logout": "Chiqish"
+  },
+  "TermsAndConditions": {
+    "main_heading": "Foydalanuvchi kelishuvi",
+    "first": {
+      "heading": "1. Umumiy qoidalar",
+      "first": "1.1. Ushbu Foydalanuvchi kelishuvi (keyingi o‘rinlarda — “Kelishuv”) Platforma foydalanuvchisi (keyingi o‘rinlarda — “Foydalanuvchi”) va smart-start.uz internet-platformasining egasi bo‘lgan MCHJ (keyingi o‘rinlarda — “Kompaniya”) o‘rtasidagi munosabatlarni tartibga soladi.",
+      "second": "1.2. Platformada ro‘yxatdan o‘tish orqali Foydalanuvchi ushbu Kelishuv shartlari bilan tanishganini va roziligini tasdiqlaydi."
+    },
+    "second": {
+      "heading": "2. Platforma xizmatlari tavsifi",
+      "first": "2.1. Platforma foydalanuvchilarga loyihalarni joylashtirish va/yoki loyihalarni qo‘llab-quvvatlash uchun ixtiyoriy pul mablag‘larini ajratish imkoniyatini taqdim etadi."
+    },
+    "third": {
+      "heading": "3. Ro‘yxatdan o‘tish va foydalanuvchi akkaunti",
+      "first": "3.1. Platformaning barcha funksiyalaridan foydalanish uchun foydalanuvchi ro‘yxatdan o‘tishi va ishonchli shaxsiy ma’lumotlarni taqdim etishi lozim.",
+      "second": "3.2. Foydalanuvchi o‘z ma’lumotlarini o‘zgarganda yangilab borishga majburdir."
+    },
+    "fourth": {
+      "heading": "4. Tomonlarning huquq va majburiyatlari",
+      "first": "4.1. Foydalanuvchining huquqlari: loyihalarni joylashtirish (moderatsiya shartlariga rioya qilgan holda), xayriya qilish, yig‘ilgan mablag‘lar haqida ma’lumot olish.",
+      "second": "4.2. Foydalanuvchi majbur: yolg‘on yoki noqonuniy ma’lumot joylashtirmasligi, uchinchi shaxslarning mualliflik va boshqa huquqlarini buzmasligi, O‘zbekiston Respublikasi qonunchiligiga amal qilishi lozim.",
+      "third": "4.3. Kompaniya huquqlari: Platforma siyosatiga zid bo‘lgan loyihalarni moderatsiya qilish yoki olib tashlash, shartlar buzilgan taqdirda akkauntga kirishni to‘xtatib qo‘yish."
+    },
+    "fifth": {
+      "heading": "5. Moliyaviy shartlar",
+      "first": "5.1. Barcha xayriyalar ixtiyoriy asosda amalga oshiriladi.",
+      "second": "5.2. Platformaning komissiyasi yig‘ilgan mablag‘larning 10 foizini tashkil etadi (agar qo‘llanilsa).",
+      "third": "5.3. Mablag‘ni qaytarish faqat texnik xatolik bo‘lgan hollarda yoki ma’muriyat qaroriga ko‘ra amalga oshiriladi, firibgarlik holatlari bundan mustasno."
+    },
+    "sixth": {
+      "heading": "6. Mas’uliyat",
+      "second": "6.1. Kompaniya foydalanuvchilarning harakatlari va loyihalarda joylashtirilgan ma’lumotlarning ishonchliligi uchun javobgar emas."
+    }
+  }
+}

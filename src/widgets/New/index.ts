@@ -1,0 +1,1 @@
+export { ProjectNews } from "./ui";
